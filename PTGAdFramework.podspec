@@ -16,7 +16,7 @@ Pod::Spec.new do |spec|
   #
 
   spec.name         = "PTGAdFramework"
-  spec.version      = "3.0.33"
+  spec.version      = "3.0.34"
   spec.summary      = "A short description of PTGAdFramework."
 
 
